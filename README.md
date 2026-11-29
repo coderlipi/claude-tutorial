@@ -1,1 +1,24 @@
-# claude-tutorial
+# Claude Code Learning: follow-along code
+
+Code and step-by-step instructions for the CoderLipi YouTube videos about Claude Code. Every folder matches one video: copy the starter files, run the same prompts, and compare with the result.
+
+## How to use a folder
+1. Open the folder's README and follow the steps.
+2. Copy the files in `starter/` into an empty folder on your computer.
+3. Start Claude Code in that folder and paste the prompts from the README, one at a time.
+4. Run the tests again to check your result.
+
+Claude Code answers can differ a little each time. If your fix looks different from the one in `solution/`, that is fine as long as the tests pass.
+
+## You need
+- Node.js (any recent version): check with `node --version`
+- Claude Code installed and signed in: check with `claude --version`
+- A code editor such as VS Code
+
+## Videos
+| Folder | Video | Topic |
+|---|---|---|
+| [01-debugging](01-debugging/README.md) | Claude Code debugging: fix 3 real bugs | Find and fix bugs with prompts |
+
+## Safety
+The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
