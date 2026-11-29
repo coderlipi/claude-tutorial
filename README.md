@@ -22,6 +22,7 @@ Claude Code answers can differ a little each time. If your fix looks different f
 | [02-tests-pass-code-wrong](02-tests-pass-code-wrong/README.md) | Claude Code: tests pass but the code is wrong | Catch a wrong rule with your own test |
 | [03-protect-secrets](03-protect-secrets/README.md) | Claude Code can read your .env secrets: how to block it | Block Claude from reading .env with a deny rule |
 | [04-stop-deleting-files](04-stop-deleting-files/README.md) | Claude Code can delete your files: how to stop it | Permission modes and deny rules for delete commands |
+| [05-read-errors](05-read-errors/README.md) | Claude Code errors that scare beginners | How to read 4 common errors and fix them |
 
 ## Safety
 The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
