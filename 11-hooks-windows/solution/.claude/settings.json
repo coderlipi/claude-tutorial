@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -Command \"Add-Content done.log ('Claude finished at ' + (Get-Date -Format HH:mm:ss))\""
+          }
+        ]
+      }
+    ]
+  }
+}

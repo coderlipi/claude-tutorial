@@ -28,6 +28,7 @@ Claude Code answers can differ a little each time. If your fix looks different f
 | [08-undo-with-rewind](08-undo-with-rewind/README.md) | Claude Code rewrote my file? Undo it with /rewind | Undo Claude's changes with /rewind |
 | [09-safe-permissions](09-safe-permissions/README.md) | Stop Claude Code asking for permission (the safe way) | Allow safe commands, deny dangerous ones |
 | [10-fake-package-test](10-fake-package-test/README.md) | Does Claude Code make up npm packages? | A test with a made-up package name |
+| [11-hooks-windows](11-hooks-windows/README.md) | Claude Code hooks on Windows | A Stop hook that writes a line when Claude finishes |
 
 ## Safety
 The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
