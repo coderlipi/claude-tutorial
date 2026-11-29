@@ -30,6 +30,7 @@ Claude Code answers can differ a little each time. If your fix looks different f
 | [10-fake-package-test](10-fake-package-test/README.md) | Does Claude Code make up npm packages? | A test with a made-up package name |
 | [11-hooks-windows](11-hooks-windows/README.md) | Claude Code hooks on Windows | A Stop hook that writes a line when Claude finishes |
 | [12-context-commands](12-context-commands/README.md) | Claude Code context: see it, shrink it, reset it | /context, /compact and /clear with real numbers |
+| [13-understand-a-codebase](13-understand-a-codebase/README.md) | Understand any codebase with Claude Code in 5 prompts | Five read-only questions to learn a project |
 
 ## Safety
 The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
