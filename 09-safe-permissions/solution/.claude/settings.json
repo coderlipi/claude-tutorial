@@ -1,0 +1,1 @@
+{"permissions":{"allow":["Bash(node:*)","PowerShell(node:*)"],"deny":["Bash(rm:*)","PowerShell(Remove-Item:*)","PowerShell(del:*)"]}}
