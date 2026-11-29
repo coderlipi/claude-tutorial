@@ -21,6 +21,7 @@ Claude Code answers can differ a little each time. If your fix looks different f
 | [01-debugging](01-debugging/README.md) | Claude Code debugging: fix 3 real bugs | Find and fix bugs with prompts |
 | [02-tests-pass-code-wrong](02-tests-pass-code-wrong/README.md) | Claude Code: tests pass but the code is wrong | Catch a wrong rule with your own test |
 | [03-protect-secrets](03-protect-secrets/README.md) | Claude Code can read your .env secrets: how to block it | Block Claude from reading .env with a deny rule |
+| [04-stop-deleting-files](04-stop-deleting-files/README.md) | Claude Code can delete your files: how to stop it | Permission modes and deny rules for delete commands |
 
 ## Safety
 The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
