@@ -19,6 +19,7 @@ Claude Code answers can differ a little each time. If your fix looks different f
 | Folder | Video | Topic |
 |---|---|---|
 | [01-debugging](01-debugging/README.md) | Claude Code debugging: fix 3 real bugs | Find and fix bugs with prompts |
+| [02-tests-pass-code-wrong](02-tests-pass-code-wrong/README.md) | Claude Code: tests pass but the code is wrong | Catch a wrong rule with your own test |
 
 ## Safety
 The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
