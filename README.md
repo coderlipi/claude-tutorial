@@ -27,6 +27,7 @@ Claude Code answers can differ a little each time. If your fix looks different f
 | [07-claude-md-wrong-place](07-claude-md-wrong-place/README.md) | Claude Code ignores your CLAUDE.md | Where CLAUDE.md must be and why it is ignored |
 | [08-undo-with-rewind](08-undo-with-rewind/README.md) | Claude Code rewrote my file? Undo it with /rewind | Undo Claude's changes with /rewind |
 | [09-safe-permissions](09-safe-permissions/README.md) | Stop Claude Code asking for permission (the safe way) | Allow safe commands, deny dangerous ones |
+| [10-fake-package-test](10-fake-package-test/README.md) | Does Claude Code make up npm packages? | A test with a made-up package name |
 
 ## Safety
 The starter code is small demo code written for the videos. Always read what Claude Code changes before you accept it, and try new prompts on a copy of your files.
